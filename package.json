@@ -1,0 +1,40 @@
+{
+  "name": "dhapk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent Android/PWA client for a mobile-optimized agent harness UI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlfaGideon/DHAPK.git"
+  },
+  "scripts": {
+    "build:web": "node scripts/build-web.mjs && node scripts/verify-web.mjs",
+    "verify:web": "node scripts/verify-web.mjs",
+    "apk:meta": "node scripts/write-apk-meta.mjs",
+    "prepare:capacitor": "node scripts/prepare-capacitor.mjs",
+    "cap:sync": "npm run prepare:capacitor && npm run build:web && cap sync android",
+    "assets:android": "capacitor-assets generate --android --iconBackgroundColor '#0B1020' --iconBackgroundColorDark '#0B1020' --splashBackgroundColor '#0B1020' --splashBackgroundColorDark '#0B1020'",
+    "assets:pwa": "node scripts/generate-pwa-icons.mjs",
+    "assets": "npm run assets:android && npm run assets:pwa",
+    "build:android:debug": "npm run cap:sync && cd android && ./gradlew assembleDebug",
+    "build:android:release": "npm run cap:sync && cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/app": "8.1.2",
+    "@capacitor/browser": "8.0.5",
+    "@capacitor/core": "8.7.1",
+    "@capacitor/keyboard": "8.0.6",
+    "@capacitor/status-bar": "8.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/android": "8.7.1",
+    "@capacitor/assets": "4.0.0",
+    "@capacitor/cli": "8.7.1",
+    "sharp": "0.35.6"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

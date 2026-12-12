@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DHAPK</string>
+    <string name="title_activity_main">DHAPK</string>
+    <string name="package_name">io.github.alfagideon.dhapk</string>
+    <string name="custom_url_scheme">io.github.alfagideon.dhapk</string>
+</resources>

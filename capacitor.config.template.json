@@ -1,0 +1,24 @@
+{
+  "appId": "io.github.alfagideon.dhapk",
+  "appName": "DHAPK",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "initialFocus": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DARK",
+      "backgroundColor": "#0B1020"
+    },
+    "Keyboard": {
+      "resize": "body"
+    }
+  }
+}
