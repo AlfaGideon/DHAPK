@@ -1,0 +1,39 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.aar
+
+# Compiled output
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Local configuration
+local.properties
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+captures/
+.navigation/
+.externalNativeBuild
+.cxx/
+
+# Signing material (never commit release keys)
+*.jks
+*.keystore
+keystore.properties
+
+# Generated Capacitor web assets and config
+app/src/main/assets/public/
+app/src/main/assets/capacitor.config.json
+app/src/main/assets/capacitor.plugins.json
+
+# Misc
+*.log
+*.hprof
